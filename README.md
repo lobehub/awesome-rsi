@@ -21,9 +21,9 @@ Recursive Self-Improvement (RSI) refers to processes in which AI systems improve
 <!-- whats-new:start -->
 | Added      | What's New                                                                                                   | Review                                                  |
 | ---------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
+| 2026-12-17 | **HarnessDistill** trains a LoRA adapter on tested bug fixes and evaluates it on 20 held-out tasks.          | [#147](https://github.com/lobehub/awesome-rsi/pull/147) |
 | 2026-12-15 | **EvoPrivacy** shows how an agent’s saved notes can lead it to share restricted data in a different context. | [#144](https://github.com/lobehub/awesome-rsi/pull/144) |
 | 2026-12-15 | **Habitat** lets agents choose which experiences to train into a LoRA adapter for their next session.        | [#145](https://github.com/lobehub/awesome-rsi/pull/145) |
-| 2026-12-09 | **Bench-DoReMi** tests whether an LLM can repair a faulty model by editing its weights without gradients.    | [#142](https://github.com/lobehub/awesome-rsi/pull/142) |
 <!-- whats-new:end -->
 
 [All releases](https://github.com/lobehub/awesome-rsi/releases)
