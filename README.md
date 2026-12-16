@@ -15,9 +15,18 @@ Recursive Self-Improvement (RSI) refers to processes in which AI systems improve
   <a href="docs/evidence-comparison.md">Compare the evidence</a> ·
   <a href="#self-modifying--self-evolving-systems">Explore self-improving systems</a> ·
   <a href="#direct-rsi--self-improvement-evaluations">Browse RSI evaluations</a> ·
-  <a href="https://github.com/lobehub/awesome-rsi/issues/new?template=suggest-resource.yml">Suggest a paper</a> ·
-  <a href="https://github.com/lobehub/awesome-rsi/releases">Recent releases</a>
+  <a href="https://github.com/lobehub/awesome-rsi/issues/new?template=suggest-resource.yml">Suggest a paper</a>
 </p>
+
+<!-- whats-new:start -->
+| Added      | What's New                                                                                                   | Review                                                  |
+| ---------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
+| 2026-12-15 | **EvoPrivacy** shows how an agent’s saved notes can lead it to share restricted data in a different context. | [#144](https://github.com/lobehub/awesome-rsi/pull/144) |
+| 2026-12-15 | **Habitat** lets agents choose which experiences to train into a LoRA adapter for their next session.        | [#145](https://github.com/lobehub/awesome-rsi/pull/145) |
+| 2026-12-09 | **Bench-DoReMi** tests whether an LLM can repair a faulty model by editing its weights without gradients.    | [#142](https://github.com/lobehub/awesome-rsi/pull/142) |
+<!-- whats-new:end -->
+
+[All releases](https://github.com/lobehub/awesome-rsi/releases)
 
 ## Contents
 

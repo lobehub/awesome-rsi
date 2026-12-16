@@ -22,3 +22,6 @@ jobs:
           fetch-depth: 0
       - name: Run awesome-lint
         run: npx --yes awesome-lint@2.3.0
+      - name: Preview What's New on main
+        if: github.event_name == 'push'
+        run: python3 -B .github/scripts/update_whats_new.py --preview >> "$GITHUB_STEP_SUMMARY"
