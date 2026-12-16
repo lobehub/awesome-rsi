@@ -91,6 +91,8 @@ The list also covers bounded forms of self-improvement and techniques that suppo
 
 [Compare experiments across 15 studies](docs/evidence-comparison.md) to see which gains survive a fresh attempt, transfer to new tasks, or help an agent make better updates.
 
+Use the [research artifact index](docs/research-artifacts.md) to find code, data, model weights and evaluation scripts for each comparison.
+
 Evidence should be distinguished at three levels:
 
 **Task gain** — The system produces better task outputs or scores, without necessarily demonstrating a persistent change to the system.
