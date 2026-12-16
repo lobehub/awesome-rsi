@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   link-check:
-    name: Check README and evidence comparison links
+    name: Check README and research documentation links
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -32,6 +32,7 @@ jobs:
             --exclude '^https://www\.alignmentforum\.org/w/recursive-self-improvement$'
             README.md
             docs/evidence-comparison.md
+            docs/research-artifacts.md
           fail: true
           failIfEmpty: true
           format: markdown
@@ -41,7 +42,7 @@ jobs:
       - name: Check the Alignment Forum overview separately
         run: |
           url='https://www.alignmentforum.org/w/recursive-self-improvement'
-          grep -Fq "($url)" README.md docs/evidence-comparison.md || exit 0
+          grep -Fq "($url)" README.md docs/evidence-comparison.md docs/research-artifacts.md || exit 0
           status=$(curl --silent --show-error --location --max-time 30 \
             --output /dev/null --write-out '%{http_code}' "$url")
           case "$status" in

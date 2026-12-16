@@ -6,6 +6,8 @@ A coding agent fixes a bug on its fourth attempt. Can it repeat the fix? Can it 
 
 Each row follows one experiment. The numbers come from the linked paper and use its tasks, metrics and budgets. Compare conditions within a row. For definitions of task gain, retained gain and improver gain, see [Scope & Terminology](../README.md#scope--terminology).
 
+To check a result yourself, see the [research artifact index](research-artifacts.md) for the available code, data, model weights and evaluation scripts.
+
 ## Repeatability
 
 **Does a repair survive a fresh attempt at the same task?** A system that stops at the first success gets several chances to pass. Freezing the repair and rerunning it measures how often it works again.
