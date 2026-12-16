@@ -12,6 +12,21 @@ permissions:
   contents: read
 
 jobs:
+  # Test the proposed scripts on their own runner. The required check-order
+  # job still reads its policy and checker from the trusted base commit.
+  test-scripts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - name: Run script tests
+        run: python3 -I -B -m unittest discover -s .github/scripts/tests -v
+
   awesome-lint:
     name: awesome-lint
     runs-on: ubuntu-latest
