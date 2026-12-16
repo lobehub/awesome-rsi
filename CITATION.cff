@@ -5,8 +5,8 @@ authors:
   - name: "MaxForAI"
     website: "https://github.com/MaxForAI"
 type: software
-version: "2026.08"
-date-released: "2026-08-17"
+version: "2026.12"
+date-released: "2026-12-17"
 abstract: "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, automated AI R&D, benchmarks, and safety."
 repository-code: "https://github.com/lobehub/awesome-rsi"
 license: "CC0-1.0"
@@ -21,3 +21,5 @@ preferred-citation:
   authors:
     - name: "MaxForAI"
   year: 2026
+  version: "2026.12"
+  url: "https://github.com/lobehub/awesome-rsi/releases/tag/v2026.12"
