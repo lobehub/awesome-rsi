@@ -12,6 +12,7 @@ Recursive Self-Improvement (RSI) refers to processes in which AI systems improve
 
 <p align="center">
   <a href="#fundamentals--getting-started">Start with three papers</a> ·
+  <a href="docs/evidence-comparison.md">Compare the evidence</a> ·
   <a href="#self-modifying--self-evolving-systems">Explore self-improving systems</a> ·
   <a href="#direct-rsi--self-improvement-evaluations">Browse RSI evaluations</a> ·
   <a href="https://github.com/lobehub/awesome-rsi/issues/new?template=suggest-resource.yml">Suggest a paper</a> ·
@@ -79,7 +80,7 @@ The list also covers bounded forms of self-improvement and techniques that suppo
 
 <!--lint enable no-emphasis-as-heading-->
 
-[Compare the evidence from six papers](docs/evidence-comparison.md) to see what carries across rounds and which baselines support each claim.
+[Compare experiments across 15 studies](docs/evidence-comparison.md) to see which gains survive a fresh attempt, transfer to new tasks, or help an agent make better updates.
 
 Evidence should be distinguished at three levels:
 
