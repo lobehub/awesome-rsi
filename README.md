@@ -447,6 +447,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) - Measures transfer to related research tasks and proposes a separate test of recursive gains, with some task assets gated and no recursive results reported in this version. (arXiv 2026)
 - [RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents](https://arxiv.org/abs/2611.01736) - Evaluates whether updated agents can continue improving their own harness and weights, reporting successive gains in one knowledge-directed run whose successor checkpoints and exact evaluation sample could not be verified publicly. (arXiv 2026)
 - [RSIBench-Data](https://arxiv.org/abs/2607.25886) - Isolates data-centric RSI by asking agents to iteratively improve training-data strategies against checkpoint feedback under a fixed post-training stack. (arXiv 2026)
+- [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167) - Reports higher validation scores but no consistent advantage for evolved editors on the same target harnesses, a comparison whose paired edit logs could not be verified publicly. (arXiv 2026)
 
 ### Frontier Lab Self-Improvement & AI R&D Evaluation Frameworks
 
