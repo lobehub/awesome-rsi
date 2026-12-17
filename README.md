@@ -1,5 +1,12 @@
 <p align="center">
-  <a href="https://github.com/lobehub/awesome-rsi"><img src="assets/awesome-rsi-map.png" width="836" alt="Awesome RSI — A Research Map of Recursive Self-Improvement"></a>
+  <a href="https://github.com/lobehub/awesome-rsi">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/awesome-rsi-dark-mobile.webp">
+      <source media="(max-width: 600px)" srcset="assets/awesome-rsi-light-mobile.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/awesome-rsi-dark.webp">
+      <img src="assets/awesome-rsi-light.webp" width="836" alt="An AI system proposes changes, tests them against a baseline and tries retained changes on new tasks. A recursive update also revises how the system proposes and tests changes.">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Awesome RSI (Recursive Self-Improvement)</h1>
