@@ -501,6 +501,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [HarnessDistill](https://github.com/liubendou/harness-distill) - Distills tested bug fixes from multiple coding-agent harnesses and languages into a LoRA adapter, then evaluates it in English and Chinese on 20 held-out SWE-bench Verified tasks.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Self-improving personal agent with a built-in learning loop that creates and refines skills from experience.
 - [HyperAgents](https://github.com/facebookresearch/HyperAgents) - Self-referential agent framework in which an editable meta-agent improves itself and the task agent for computable objectives.
+- [NS-RSI](https://github.com/l4rp7/ns-rsi) - Checks candidate LoRA updates for retention before activating the accepted adapter for later requests.
 - [OpenAmer](https://github.com/openamer/openamer) - Provides a personal agent runtime that checks edits to its own code and skill files, retains accepted changes on disk, and restores the previous contents when verification fails.
 - [SEAL](https://github.com/Continual-Intelligence/SEAL) - Official code for language models that generate their own adaptation data and update instructions.
 - [SIA](https://github.com/hexo-ai/sia) - Self-improving AI framework that iteratively updates an agent harness and, when configured, the target model's weights.
