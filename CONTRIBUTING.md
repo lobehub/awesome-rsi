@@ -145,6 +145,9 @@ If a genuinely mixed dated/undated direct-entry list is introduced later, it mus
 | Coding / Software-Engineering Self-Improvement / Self-Modifying Coding Agents | 全带年份 / Year |
 | Coding / Software-Engineering Self-Improvement / Iterative Repair & Training | 全带年份 / Year |
 | Automated AI R&D | 全带年份 / Year |
+| Infrastructure-level RSI / Inference & Serving Engine Self-Improvement | 全带年份 / Year |
+| Infrastructure-level RSI / GPU Kernel Self-Improvement | 全带年份 / Year |
+| Infrastructure-level RSI / Infrastructure Optimization Benchmarks | 全带年份 / Year |
 | Embodied & Physical Self-Improvement | 全带年份 / Year |
 | Evolutionary & Open-Ended RSI | 全带年份 / Year |
 | Safety, Alignment & Theory（直接条目） | 全带年份 / Year |
@@ -157,6 +160,7 @@ If a genuinely mixed dated/undated direct-entry list is introduced later, it mus
 | Frameworks & Tools / Self-Modifying / Self-Evolving Systems | 全无年份 / Alphabetical |
 | Frameworks & Tools / Harness / Memory / Skill Evolution | 全无年份 / Alphabetical |
 | Frameworks & Tools / Automated Search / AI R&D | 全无年份 / Alphabetical |
+| Frameworks & Tools / Inference & Serving Optimization | 全无年份 / Alphabetical |
 | Blog Posts & Discussions | 全带年份 / Year |
 | Talks & Videos | 全带年份 / Year |
 | Related Awesome Lists | 全带年份，但现规则明确按标题 / Alphabetical |
