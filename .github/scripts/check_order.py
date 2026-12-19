@@ -19,6 +19,7 @@ ALPHA = {
  ('Frameworks & Tools', 'Self-Modifying / Self-Evolving Systems'),
  ('Frameworks & Tools', 'Harness / Memory / Skill Evolution'),
  ('Frameworks & Tools', 'Automated Search / AI R&D'),
+ ('Frameworks & Tools', 'Inference & Serving Optimization'),
  ('Related Awesome Lists',),
 }
 YEAR = {
@@ -28,6 +29,7 @@ YEAR = {
  *(('Multi-Agent Self-Improvement', s) for s in ['Co-Evolution','Inference-time Debate']),
  *(('Coding / Software-Engineering Self-Improvement', s) for s in ['Self-Modifying Coding Agents','Iterative Repair & Training']),
  *((s,) for s in ['Automated AI R&D','Embodied & Physical Self-Improvement','Evolutionary & Open-Ended RSI','Safety, Alignment & Theory','Introspection & Self-Modeling','Blog Posts & Discussions','Talks & Videos']),
+ *(('Infrastructure-level RSI', s) for s in ['Inference & Serving Engine Self-Improvement','GPU Kernel Self-Improvement','Infrastructure Optimization Benchmarks']),
  ('Safety, Alignment & Theory','Supporting Safety Foundations'),
  *(('Benchmarks & Evaluations',s) for s in ['Direct RSI & Self-Improvement Evaluations','Frontier Lab Self-Improvement & AI R&D Evaluation Frameworks','AI R&D Capability Proxies','Agent Capability Proxies']),
 }
