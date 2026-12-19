@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   link-check:
-    name: Check README external links
+    name: Check README and research documentation links
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -20,6 +20,7 @@ jobs:
         uses: lycheeverse/lychee-action@v2.9.0
         with:
           args: >-
+            --config lychee.toml
             --verbose
             --no-progress
             --max-retries 5
@@ -28,8 +29,24 @@ jobs:
             --exclude '^https?://(www\.)?sciencedirect\.com(/|$)'
             --exclude '^https?://(www\.)?openai\.com(/|$)'
             --exclude '^https?://www\.lesswrong\.com(/|$)'
+            --exclude '^https://www\.alignmentforum\.org/w/recursive-self-improvement$'
             README.md
+            docs/evidence-comparison.md
+            docs/research-artifacts.md
           fail: true
           failIfEmpty: true
           format: markdown
           jobSummary: true
+
+      # Vercel sometimes challenges automated requests to this page with HTTP 429.
+      - name: Check the Alignment Forum overview separately
+        run: |
+          url='https://www.alignmentforum.org/w/recursive-self-improvement'
+          grep -Fq "($url)" README.md docs/evidence-comparison.md docs/research-artifacts.md || exit 0
+          status=$(curl --silent --show-error --location --max-time 30 \
+            --output /dev/null --write-out '%{http_code}' "$url")
+          case "$status" in
+            2??) echo "HTTP $status for $url" ;;
+            429) echo "::warning::HTTP 429 for $url. Check this page manually." ;;
+            *) echo "::error::HTTP $status for $url"; exit 1 ;;
+          esac
