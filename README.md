@@ -58,6 +58,8 @@ Recursive Self-Improvement (RSI) refers to processes in which AI systems improve
   - [Self-Modifying Coding Agents](#self-modifying-coding-agents)
   - [Iterative Repair & Training](#iterative-repair--training)
 - [Automated AI R&D](#automated-ai-rd)
+- [Infrastructure-level RSI](#infrastructure-level-rsi)
+  - [Inference & Serving Engine Self-Improvement](#inference--serving-engine-self-improvement)
 - [Embodied & Physical Self-Improvement](#embodied--physical-self-improvement)
 - [Evolutionary & Open-Ended RSI](#evolutionary--open-ended-rsi)
 - [Safety, Alignment & Theory](#safety-alignment--theory)
@@ -357,6 +359,14 @@ Systems that automate parts of AI research and development, including experiment
 - [Towards End-to-End Automation of AI Research (The AI Scientist-v2)](https://doi.org/10.1038/s41586-026-10265-5) - Uses template-free agentic tree search to propose hypotheses, run experiments, analyze results, and write complete research papers. (Nature 2026)
 - [Towards Execution-Grounded Automated AI Research](https://arxiv.org/abs/2601.14525) - Converts LLM pre-training and post-training into executable research environments where evolutionary search learns from experimental outcomes. (arXiv 2026)
 - [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](https://arxiv.org/abs/2408.06292) - Automates idea generation, experimentation, paper writing, and review to create a reusable loop for machine-learning research. (arXiv 2024)
+
+## Infrastructure-level RSI
+
+Systems that improve the software infrastructure models run on, starting with inference and serving engines. The update target is engine code and configuration rather than agent harnesses; evidence centers on verified speedups retained in the shipped engine.
+
+### Inference & Serving Engine Self-Improvement
+
+- [SEIS: Self-Evolving Inference Systems](https://arxiv.org/abs/2610.04646) - Evolves a complete mini-sglang engine through iterative agent sessions that inherit code and reports; the paper reports 3.27× the original throughput for single-request Qwen3-0.6B on an H100 and that by session 20 chained sessions exceed a best-of-k independent-session reference, with no public link to the evolved code or session histories. (arXiv 2026)
 
 ## Embodied & Physical Self-Improvement
 
