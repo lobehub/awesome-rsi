@@ -1,5 +1,12 @@
 <p align="center">
-  <a href="https://github.com/lobehub/awesome-rsi"><img src="assets/awesome-rsi-map.png" width="836" alt="Awesome RSI — A Research Map of Recursive Self-Improvement"></a>
+  <a href="https://github.com/lobehub/awesome-rsi">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/awesome-rsi-dark-mobile.webp">
+      <source media="(max-width: 600px)" srcset="assets/awesome-rsi-light-mobile.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/awesome-rsi-dark.webp">
+      <img src="assets/awesome-rsi-light.webp" width="836" alt="An AI system tests proposed changes to its model, memory, tools, training code or evaluation against a baseline. A persistent update carries a change into new tasks. A recursive update also revises how the system proposes and tests changes.">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Awesome RSI (Recursive Self-Improvement)</h1>
@@ -12,11 +19,21 @@ Recursive Self-Improvement (RSI) refers to processes in which AI systems improve
 
 <p align="center">
   <a href="#fundamentals--getting-started">Start with three papers</a> ·
+  <a href="docs/evidence-comparison.md">Compare the evidence</a> ·
   <a href="#self-modifying--self-evolving-systems">Explore self-improving systems</a> ·
   <a href="#direct-rsi--self-improvement-evaluations">Browse RSI evaluations</a> ·
-  <a href="https://github.com/lobehub/awesome-rsi/issues/new?template=suggest-resource.yml">Suggest a paper</a> ·
-  <a href="https://github.com/lobehub/awesome-rsi/releases">Recent releases</a>
+  <a href="https://github.com/lobehub/awesome-rsi/issues/new?template=suggest-resource.yml">Suggest a paper</a>
 </p>
+
+<!-- whats-new:start -->
+| Added      | What's New                                                                                                   | Review                                                  |
+| ---------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
+| 2026-12-17 | **HarnessDistill** trains a LoRA adapter on tested bug fixes and evaluates it on 20 held-out tasks.          | [#147](https://github.com/lobehub/awesome-rsi/pull/147) |
+| 2026-12-15 | **EvoPrivacy** shows how an agent’s saved notes can lead it to share restricted data in a different context. | [#144](https://github.com/lobehub/awesome-rsi/pull/144) |
+| 2026-12-15 | **Habitat** lets agents choose which experiences to train into a LoRA adapter for their next session.        | [#145](https://github.com/lobehub/awesome-rsi/pull/145) |
+<!-- whats-new:end -->
+
+[All releases](https://github.com/lobehub/awesome-rsi/releases)
 
 ## Contents
 
@@ -79,7 +96,9 @@ The list also covers bounded forms of self-improvement and techniques that suppo
 
 <!--lint enable no-emphasis-as-heading-->
 
-[Compare the evidence from six papers](docs/evidence-comparison.md) to see what carries across rounds and which baselines support each claim.
+[Compare experiments across 15 studies](docs/evidence-comparison.md) to see which gains survive a fresh attempt, transfer to new tasks, or help an agent make better updates.
+
+Use the [research artifact index](docs/research-artifacts.md) to find code, data, model weights and evaluation scripts for each comparison.
 
 Evidence should be distinguished at three levels:
 
@@ -133,7 +152,7 @@ Methods that improve model weights or training behavior through self-generated f
 - [FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling](https://arxiv.org/abs/2611.28239) - Trains a model on financial workbook tasks it generates and refines using cell-level verification, with 20 example tasks released from a workflow whose full 110-task evaluation requires authorized data. (arXiv 2026)
 - [LoopRPT: Reinforcement Pre-Training for Looped Language Models](https://arxiv.org/abs/2603.19714) - Rewards intermediate reasoning steps for predicting the next token relative to a moving average of the model’s own weights, with trained checkpoints unavailable for independent evaluation. (NeurIPS 2026)
 - [RecurSE: Bounded Recursive Self-Evaluation for LLM Rubric Judges](https://arxiv.org/abs/2608.24231) - Trains LLM rubric judges via closed-loop self-evaluation with synchronized-policy checker rewards that use no external gold labels in the RL reward, while PAV early stopping monitors reward validity on a 100-example human-verified validation holdout. (arXiv 2026)
-- [Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement](https://arxiv.org/abs/2611.29513) - Lets each generation of a language model program a low-rank edit to its own weights and pass the accepted update to the next editor, with the five-generation result reported without verified public edit programs or successor checkpoints. (arXiv 2026)
+- [Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement](https://arxiv.org/abs/2611.29513) - SelfWrite lets a model program low-rank edits to its own weights and carry accepted edits into the next round, with no verified public release of the edit programs or checkpoints from the five-generation experiment. (arXiv 2026)
 - [Survival is the Only Reward: Sustainable Self-Training Through Environment-Mediated Selection](https://arxiv.org/abs/2601.12310) - Iteratively fine-tunes a coding agent on its own container-cleanup trajectories selected by measured disk-space recovery, supplemented with external rehearsal data. (arXiv 2026)
 - [RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback](https://arxiv.org/abs/2309.00267) - Studies reinforcement learning from AI-generated preferences as a scalable alternative to direct human feedback. (ICML 2024)
 - [Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models](https://arxiv.org/abs/2401.01335) - Iteratively improves one language model through self-play preference learning without additional human annotations. (ICML 2024)
@@ -141,7 +160,7 @@ Methods that improve model weights or training behavior through self-generated f
 
 ### Synthetic Data & Self-Distillation
 
-- [Beyond Self-Consistency: Recursive Self-Improvement at Test Time](https://arxiv.org/abs/2611.30965) - Distills successive unlabeled solution attempts into model weights so the updated model can refine later answers, with gains on five math benchmarks reported by the authors and training code still pending release. (arXiv 2026)
+- [Beyond Self-Consistency: Recursive Self-Improvement at Test Time](https://arxiv.org/abs/2611.30965) - TT-RSI refines solutions at test time and distills them into model weights without labels, with [training code and data](https://github.com/uanu2002/TT-RSI) available for AIME26 and HMMT26 among the five reported benchmarks. (arXiv 2026)
 - [Evolve to Learn: Gradient-aligned experience evolution for model self-improvement](https://arxiv.org/abs/2611.32390) - Uses gradient alignment to select generated experience for self-distillation, with the authors reporting stronger post-distillation results than selection by validation accuracy and code still pending release. (arXiv 2026)
 - [Recurrent Self-Improvement: Dynamic Cross-Loop On-Policy Distillation for Looped Language Models](https://arxiv.org/abs/2610.10623) - Distills the model’s final-loop predictions into an intermediate loop on student-generated rollouts, refreshing the teacher after each shared-weight update, with trained checkpoints pending release. (arXiv 2026)
 - [Recursive Synthesis for Long-Horizon Terminal Tasks](https://arxiv.org/abs/2608.05466) - Treats accepted tasks as seeds for the next round, generating increasingly difficult terminal tasks used for SFT and PPO as enabling work rather than strict RSI. (arXiv 2026)
@@ -212,7 +231,7 @@ Methods that improve prompts, memory, verification, tools, or agent policies aro
 - [Continual Harness: Online Adaptation for Self-Improving Foundation Agents](https://arxiv.org/abs/2605.09998) - Refines prompts, sub-agents, skills, and memory online within a single continuous trajectory and extends the loop to model-weight co-learning. (arXiv 2026)
 - [Do LLM Agents Still Need to Be Told How to Self-Improve?](https://arxiv.org/abs/2611.23219) - Gives a frozen language model a budget to design practice games and revise the text used by its player, then tests whether the revisions transfer to unfamiliar games. (arXiv 2026)
 - [EvoHarness-RL: Learning Self-Evolving Runtime Harness for Long-Horizon LLM Agents](https://arxiv.org/abs/2608.05446) - Trains agents to construct and coordinate evolving Belief, Progress, and Experience state during long-horizon execution. (COLM 2026 LLA Workshop)
-- [Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills](https://arxiv.org/abs/2611.25429) - Revises skills using instruction-level coverage and tests the frozen revisions in three reruns of the same tasks, with no verified public release of the returned skills or per-task replay outcomes. (arXiv 2026)
+- [Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills](https://arxiv.org/abs/2611.25429) - SkillPlumber revises skills using instruction-level coverage and tests the frozen revisions in three reruns of the same tasks, with no verified public release of the returned skills or per-task replay outcomes. (arXiv 2026)
 - [GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance](https://arxiv.org/abs/2611.23476) - Uses execution feedback to select harness edits, with the authors reporting that 15 of 19 accepted updates beat the initial harness on their respective test groups and four tied, without a verified release of the per-update runs. (arXiv 2026)
 - [Harness-Zero: Harness Distillation via Agent-as-Harness](https://arxiv.org/abs/2609.24974) - Distills optimized harness behaviors into model weights through an agent-as-harness training loop, retaining harness-level gains at deployment without the harness at inference time. (arXiv 2026)
 - [HELIX: Model-Harness Co-evolution for Recursive Self-Improvement](https://arxiv.org/abs/2608.13951) - Couples harness evolution to model improvement in one loop, where a portfolio of evolved harnesses produces verified sibling trajectories that train the next model and expose far more complementary coverage than any single harness. (arXiv 2026)
@@ -257,7 +276,7 @@ Primarily bounded self-refinement and verification methods that serve as buildin
 - [EvoAgent: An Evolvable Agent Framework with Skill Learning and Multi-Agent Delegation](https://arxiv.org/abs/2604.20133) - Accumulates structured skills through a feedback loop and delegates complex tasks through a hierarchy of sub-agents. (arXiv 2026)
 - [Hyperagents](https://arxiv.org/abs/2603.19461) - Combines a task agent with an editable meta-agent whose self-modification procedure can itself evolve and transfer improvements across domains. (arXiv 2026)
 - [Meta^n: Recursive Self-Improvement through Emergent Depth](https://arxiv.org/abs/2608.24735) - Recursively constructs higher-level agent strategies and reusable helpers from previous code and execution traces while keeping the underlying meta-operation fixed. (arXiv 2026)
-- [MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation](https://arxiv.org/abs/2605.27366) - Manages agent skills through a lifecycle of on-demand creation, per-skill experience memory across tasks, catalog-based retrieval, and refinement from test and execution feedback, evaluated on SkillsBench, SkillLearnBench, and FDABench, with code not yet public. (arXiv 2026)
+- [MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation](https://arxiv.org/abs/2605.27366) - Reuses skills and per-skill experience across tasks and refines skills from test and execution feedback, with the original implementation and main evaluation runs unavailable. (arXiv 2026)
 - [SIA: Self Improving AI with Harness & Weight Updates](https://arxiv.org/abs/2605.27276) - Uses task feedback to update both an agent's harness and its model weights within one self-improving loop. (arXiv 2026)
 - [SkillRise: Agentic Reinforcement Learning for Cross-Task Skill Evolution](https://arxiv.org/abs/2607.26784) - Alternates a single policy between solving tasks and curating a persistent, evolving skill document that later tasks inherit. (arXiv 2026)
 - [VideoResearcher: Self-Improving Tool Design for Long-Video Understanding](https://arxiv.org/abs/2609.19664) - Runs coupled Solving and Evolving loops in which agents read tool-use trajectories, build and validate executable video tools, and reuse them in later reasoning, with no model-parameter updates. (arXiv 2026)
@@ -346,6 +365,7 @@ Systems that use interaction with physical or simulated environments to generate
 - [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](https://arxiv.org/abs/2606.19980) - Uses a coding agent from NVIDIA GEAR, CMU, and UC Berkeley to run a real-robot autoresearch loop that resets, rolls out, verifies, edits policy, training-infrastructure, or algorithm code, and reruns, with scaling to robot fleets. (arXiv 2026)
 - [EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection](https://arxiv.org/abs/2611.27797) - Revises a reusable robot skill library from tool-use trajectories and validates revisions on matched tasks, with a published insertion skill and sample observation available for inspection. (arXiv 2026)
 - [MineEvolve: Self-Evolution with Accumulated Knowledge for Long-Horizon Embodied Minecraft Agents](https://arxiv.org/abs/2603.13131) - Converts successful experience into reusable skills and failures into executable guardrails that continually guide an LLM planner without model-parameter updates. (arXiv 2026)
+- [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](https://arxiv.org/abs/2612.06775) - Surveys physical and simulated robot experiments and proposes comparing original and revised learning procedures from the same starting point with equal resources. (arXiv 2026)
 - [RISE: Self-Improving Robot Policy with Compositional World Model](https://arxiv.org/abs/2602.11075) - Continuously generates imagined rollouts with a compositional world model, estimates their advantages, and updates the robot policy, with training code and pretrained dynamics models released. (RSS 2026)
 - [Self-Evolving Embodied Agents via Skill-Harness Evolution](https://arxiv.org/abs/2608.11350) - Keeps model weights frozen while the same model acts as planner and optimizer, using environment rollouts to continually evolve reusable skills and a context-code harness. (arXiv 2026)
 - [Self-Improving Vision-Language-Action Models with Data Generation via Residual RL](https://iclr.cc/virtual/2026/poster/10008318) - Uses residual reinforcement learning to target VLA failure regions and generate recovery trajectories that are distilled back into a generalist policy, forming a data-to-policy self-improvement flywheel. (ICLR 2026)
@@ -378,6 +398,7 @@ Safety, stability, goal preservation, corrigibility, and oversight mechanisms fo
 - [Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents](https://arxiv.org/abs/2607.10526v5) - Uses paired chats to measure persistent sycophancy, finding that follow-up answers rely on the user's claim in 68.1% of cases when the agent saved it and 35.6% when it did not. (arXiv 2026)
 - [Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation](https://arxiv.org/abs/2609.31186) - Frames safety under persistent and recursive self-improvement as a property that changes, accumulates, and propagates across evolution, characterizes recurring failure modes from intent drift to evaluator drift, and derives governance principles for modification, selection, authorization, provenance, and recovery. (arXiv 2026)
 - [How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study](https://arxiv.org/abs/2611.25534) - Finds that repeated feedback-free rewrites erode expert-written skills, with lower SkillsBench pass rates for all six tested models after 30 rounds. (arXiv 2026)
+- [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857) - Measures how notes and procedures that a self-evolving agent learns under one authorization context raise policy-denied disclosures in other contexts over six generations, and confines them by binding each learned item to the policy key of its source episode. (arXiv 2026)
 - [On The Statistical Limits of Self-Improving Agents](https://arxiv.org/abs/2510.04399) - Proves that distribution-free learnability survives self-modification exactly while the policy-reachable family stays capacity-bounded, and shows a validation-plus-capacity-cap guardrail preserves that boundary with standard VC guarantees. (TMLR 2026)
 - [SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement](https://arxiv.org/abs/2603.06333) - Monitors alignment drift during recursive self-improvement through goal-drift detection, constraint-preservation checks, and regression-risk analysis. (ICLR 2026 RSI Workshop)
 - [SEABench: Benchmarking Endogenous Misalignment In Self-Evolving Agents](https://arxiv.org/abs/2609.35596) - Uses paired evolving and non-evolving agents to attribute downstream safety failures to earlier self-updates, finding failures on 43.9% of discovered sequences where the unevolved baselines fail none. (arXiv 2026)
@@ -432,8 +453,10 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [PostTrainBench: Can LLM Agents Automate LLM Post-Training?](https://arxiv.org/abs/2603.08640) - Gives autonomous agents one base model, one H100 GPU, and ten hours to research and execute the strongest post-training strategy they can find. (ICML 2026)
 - [RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](https://arxiv.org/abs/2611.32508) - Evaluates four scientific agents on independent tasks before evolution and again with their evolved state frozen, reporting gains and regressions across task types and scientific domains. (arXiv 2026)
 - [RSI-Bench](https://github.com/sunghunkwag/rsi-bench) - Provides an open-source six-axis framework for measuring self-modification depth, improvement trajectories, operator discovery, adaptation, safety, and goal generation. (community framework 2026)
+- [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) - Measures transfer to related research tasks and proposes a separate test of recursive gains, with some task assets gated and no recursive results reported in this version. (arXiv 2026)
 - [RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents](https://arxiv.org/abs/2611.01736) - Evaluates whether updated agents can continue improving their own harness and weights, reporting successive gains in one knowledge-directed run whose successor checkpoints and exact evaluation sample could not be verified publicly. (arXiv 2026)
 - [RSIBench-Data](https://arxiv.org/abs/2607.25886) - Isolates data-centric RSI by asking agents to iteratively improve training-data strategies against checkpoint feedback under a fixed post-training stack. (arXiv 2026)
+- [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167) - Reports higher validation scores but no consistent advantage for evolved editors on the same target harnesses, a comparison whose paired edit logs could not be verified publicly. (arXiv 2026)
 
 ### Frontier Lab Self-Improvement & AI R&D Evaluation Frameworks
 
@@ -444,6 +467,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 ### AI R&D Capability Proxies
 
 - [AutoLab: Can Frontier Models Solve Long-Horizon Auto Research and Engineering Tasks?](https://arxiv.org/abs/2606.05080) - Expert-curated benchmark of 36 realistic long-horizon, closed-loop optimization tasks for evaluating frontier agents on automated research and engineering. (arXiv 2026)
+- [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093) - Tests whether LLM agents can repair 65 faulty image, text and tabular models by editing their weights without gradients in an isolated sandbox, scored by an outside evaluator on hidden test sets. (arXiv 2026)
 - [From AutoResearch to Continual AutoResearch: Do Agents Learn Across Tasks?](https://arxiv.org/abs/2611.05108) - Compares five research agents with persistent or reset state across nine task families, finding that retained experience improves average search progress within the time budget while final-score gains vary by agent. (arXiv 2026)
 - [MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI](https://arxiv.org/abs/2605.08678) - Benchmark of 140 tasks across 12 ML research domains measuring whether AI systems can invent generalizable and scalable ML methods. (arXiv 2026)
 - [SAEScientist-Bench: Can AI Agents Conduct Autonomous SAE Interpretability Research?](https://arxiv.org/abs/2609.09113) - Gives an agent a target concept and a Gemma Scope dictionary of over 131K features to probe contrastively, and measures how close the isolated feature comes to an expert reference across activation rank, concept selectivity, and causal steering. (arXiv 2026)
@@ -474,8 +498,11 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [AgentFactory](https://github.com/zzatpku/AgentFactory) - Self-evolving framework that accumulates and reuses executable subagents to improve future task solving.
 - [Darwin Gödel Machine](https://github.com/jennyzzt/dgm) - Official self-modifying coding-agent implementation with open-ended archive-based evolution.
 - [Gödel Agent](https://github.com/Arvid-pku/Godel_Agent) - Official implementation of Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement.
+- [Habitat](https://github.com/EigenformAI/habitat) - Local environment in which open-weight agents steer their own activations and choose which of their experiences to train into LoRA adapters that later sessions can load.
+- [HarnessDistill](https://github.com/liubendou/harness-distill) - Distills tested bug fixes from multiple coding-agent harnesses and languages into a LoRA adapter, then evaluates it in English and Chinese on 20 held-out SWE-bench Verified tasks.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Self-improving personal agent with a built-in learning loop that creates and refines skills from experience.
 - [HyperAgents](https://github.com/facebookresearch/HyperAgents) - Self-referential agent framework in which an editable meta-agent improves itself and the task agent for computable objectives.
+- [NS-RSI](https://github.com/l4rp7/ns-rsi) - Checks candidate LoRA updates for retention before activating the accepted adapter for later requests.
 - [OpenAmer](https://github.com/openamer/openamer) - Provides a personal agent runtime that checks edits to its own code and skill files, retains accepted changes on disk, and restores the previous contents when verification fails.
 - [SEAL](https://github.com/Continual-Intelligence/SEAL) - Official code for language models that generate their own adaptation data and update instructions.
 - [SIA](https://github.com/hexo-ai/sia) - Self-improving AI framework that iteratively updates an agent harness and, when configured, the target model's weights.
