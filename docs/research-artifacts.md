@@ -2,9 +2,9 @@
 
 This index follows the experiments in the [evidence guide](evidence-comparison.md). Study names link to the reported results. The other columns identify the public materials and gaps for that experiment.
 
-**Last checked** · 20 December 2026 for NavRSI, RSI-Drift, Recurva and PinPatch. The remaining entries were checked on 17 December 2026.
+**Last checked** · 20 December 2026 for NavRSI, RSI-Drift, Recurva, PinPatch, RSI-Efficiency, Zevo and the RSI meta-analysis. The remaining entries were checked on 17 December 2026.
 
-[Repeatability](#repeatability) · [Transfer](#transfer) · [Weights and harnesses](#weights-and-harnesses) · [Testing the improver](#testing-the-improver) · [Regressions and safety](#regressions-and-safety)
+[Repeatability](#repeatability) · [Transfer](#transfer) · [Weights and harnesses](#weights-and-harnesses) · [Testing the improver](#testing-the-improver) · [Efficiency](#efficiency) · [Acceleration](#acceleration) · [Regressions and safety](#regressions-and-safety)
 
 ## How to read the tables
 
@@ -61,6 +61,23 @@ For a first check without a model API, try the [Reflexion logs](#repeatability),
 **Archive scope.** The authors’ public folders list `swe_results.zip` for Darwin Gödel Machine and `outputs_os.zip` for Hyperagents. We checked the listings only. Coverage of every baseline and transferred component remains unverified.
 
 **Check the Recurva split.** In `splits.json`, the `stream`, `val` and `test` arrays contain 20, 10 and 20 distinct task IDs, respectively. Their union has 50 IDs. The retention rule uses validation tasks, while Table 6 reports reward on the separate test set.
+
+## Efficiency
+
+| Study | Code | Data and run records | Model weights | Evaluation scripts |
+| --- | --- | --- | --- | --- |
+| [RSI-Efficiency](https://arxiv.org/pdf/2612.22689v1#page=5) | [Search and selection](https://github.com/junle-li/RSI-Efficiency/blob/785c1965b955c815619032fc0769a7d58f114504/rsi_efficiency/search.py). | [Task splits](https://github.com/junle-li/RSI-Efficiency/tree/785c1965b955c815619032fc0769a7d58f114504/manifests/frozen/v3) and [search totals](https://arxiv.org/pdf/2612.22689v1#page=21). Original call logs unverified. | Fixed. [Configuration](https://github.com/junle-li/RSI-Efficiency/blob/785c1965b955c815619032fc0769a7d58f114504/configs/experiment.toml) names the task and improvement models. Reruns need model access. | [Episode measurements](https://github.com/junle-li/RSI-Efficiency/blob/785c1965b955c815619032fc0769a7d58f114504/rsi_efficiency/measurement.py) and [reproduction guide](https://github.com/junle-li/RSI-Efficiency/blob/785c1965b955c815619032fc0769a7d58f114504/docs/reproduction.md). |
+
+**Check the break-even estimate.** In [Table 16](https://arxiv.org/pdf/2612.22689v1#page=21), AFlow spent 20.089 million tokens on HotpotQA search and selection in S01. Divide by the [23,904 tokens saved per task](https://arxiv.org/pdf/2612.22689v1#page=7) and round up to 841 tasks. Use the same run for both numbers. Rounded inputs can shift the last few digits.
+
+## Acceleration
+
+| Study | Code | Data and run records | Model weights | Evaluation scripts |
+| --- | --- | --- | --- | --- |
+| [Zevo](https://arxiv.org/html/2612.22933v1#S6.F9) | [Validation split](https://github.com/Zesearch/Zevo/blob/4634f821bddea1483a1b9c17d2949c30654badf8/src/zevo/engine/method/validation_split.py). | [Math L1 scores](https://huggingface.co/Zesearch/Zevo-Math-L1/blob/e1a3f90fcbe2545208761005edc45a9da9db4009/zevo_evaluation.json) identify iteration 7. The file covers the selected checkpoint only. | [Selected weights](https://huggingface.co/Zesearch/Zevo-Math-L1/tree/e1a3f90fcbe2545208761005edc45a9da9db4009) listed. A full sequence of intermediate weights is unverified. | [Evaluation runner](https://github.com/Zesearch/Zevo/blob/4634f821bddea1483a1b9c17d2949c30654badf8/src/zevo/engine/agent/drivers/evaluation_runner.py). Average the six entries in `scores.test` to check the reported 54.46%. |
+| [RSI meta-analysis](https://arxiv.org/html/2612.14864v1#S6.SS5) | [Paper source](https://arxiv.org/src/2612.14864v1) includes summary tables and reported estimates. Analysis code unverified. | [Included studies](https://arxiv.org/html/2612.14864v1#A4) and [extraction codebook](https://arxiv.org/html/2612.14864v1#A2.T7). Underlying series-level records unverified. | No new weights needed to check the published aggregates. | [Methods](https://arxiv.org/html/2612.14864v1#S5) describe the fit. Scripts to refit the model from the individual series are unverified. |
+
+**Check the three-round comparison.** In the paper source, the 55 rows in `included_table.tex` sum to 720 series. In `results_macros.tex`, `BalSeries` and `BalStudies` narrow this to 31 series from 10 studies. Subtract consecutive values of `BalOne`, `BalTwo` and `BalThree`, starting at zero. [Table 4](https://arxiv.org/html/2612.14864v1#S6.T4) also includes series that drop out before round 3.
 
 ## Regressions and safety
 
