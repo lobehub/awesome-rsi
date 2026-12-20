@@ -377,6 +377,7 @@ Systems that improve the software infrastructure models run on, starting with in
 ### Inference & Serving Engine Self-Improvement
 
 - [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](https://arxiv.org/abs/2612.18163) - Uses feedback from past runs to refine how agents [patch SGLang, vLLM and vLLM-Ascend](https://github.com/redai-studio/RedRSI-Serve), reporting up to 4.73× baseline throughput online and 4.46× in batch tests, with no public links to the evaluated checkpoints, full prompt set or cross-run traces. (arXiv 2026)
+- [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](https://arxiv.org/abs/2612.05815) - Rebuilds an LLM serving engine around reloadable units so agent edits commit in 1.0–2.2 s on one GPU, and reports 4–12 hour autonomous campaigns whose evolved engines block 12 silent-corrupting kernels and reach 19.0–31.8% higher output throughput on unseen 256K agent traces, with the engine and package catalog public but the evaluated checkpoints unlinked. (arXiv 2026)
 - [SEIS: Self-Evolving Inference Systems](https://arxiv.org/abs/2610.04646) - Evolves a complete mini-sglang engine through iterative agent sessions that inherit code and reports; the paper reports 3.27× the original throughput for single-request Qwen3-0.6B on an H100 and that by session 20 chained sessions exceed a best-of-k independent-session reference, with no public link to the evolved code or session histories. (arXiv 2026)
 
 ## Embodied & Physical Self-Improvement
