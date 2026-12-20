@@ -5,8 +5,10 @@ A coding agent fixes a bug on its fourth attempt. What did it learn? Choose a co
 - **Recursion.** [Can a later system make better updates?](#testing-the-improver) Give two editors the same starting point and budget. Check [which component changed](#weights-and-harnesses).
 - **Persistence.** [Does the fix work again?](#repeatability) Then [change the task or the environment](#transfer). Distinguish gains that survive with the system frozen from gains that require further learning.
 - **Reliability.** [Can the agent tell when it is wrong?](#regressions-and-safety) Check its completion claims against independent outcomes and replay past successes before accepting an edit.
+- **Efficiency.** [When does an edit pay for itself?](#efficiency) Compare task quality and running costs, including the work of finding and checking the edit.
+- **Acceleration.** [Do later rounds add more?](#acceleration) Track the gain from each round on a consistent scale.
 
-Each row follows one experiment. The numbers come from the linked paper and use its tasks, metrics and budgets. Compare conditions within a row. For definitions of task gain, retained gain and improver gain, see [Scope & Terminology](../README.md#scope--terminology).
+The numbers come from the linked papers. Compare conditions within the same experiment, using its tasks, metrics and budgets. For definitions of task gain, retained gain and improver gain, see [Scope & Terminology](../README.md#scope--terminology).
 
 To check a result yourself, see the [research artifact index](research-artifacts.md) for the available code, data, model weights and evaluation scripts.
 
@@ -53,6 +55,32 @@ To check a result yourself, see the [research artifact index](research-artifacts
 | **Hyperagents** · [Figure 3](https://arxiv.org/pdf/2603.19461v2#page=10) · [Component transfer](https://arxiv.org/pdf/2603.19461v2#page=11) | A meta-agent writes changes to a task agent. The authors transfer components from paper review and robotics reward design to Olympiad math grading. | Hold the meta-agent fixed for 50 iterations. Transfer only the meta-agent, only the task agent, both or neither. Measure the best generated agent’s score gain over its starting point (imp@50). | Gains were 0.620, 0.100, 0.630 and 0.000, respectively. Transferring the editor alone recovered almost the entire gain of transferring both components in this setting. |
 | **Search-RSI** · [Table 3](https://arxiv.org/html/2611.27780v2#S5.T3) | An updated search policy diagnoses gaps, probes tasks and supplies demonstrations as the task pool and retrieval index expand. | In the 9B experiment, compare the current policy in those roles with the initial policy held fixed. A separate variant uses a 27B teacher for demonstrations. | The six-benchmark average over three seeds was 69.1 with the current policy and 65.9 with the frozen one. Teacher demonstrations scored 69.2. Keeping the training process aligned with the learner mattered here, and another source of demonstrations worked too. |
 | **Recurva** · [§5.4, Table 6](https://arxiv.org/html/2612.29132v1#S5.T6) | An outer loop decides which lessons reach later rounds. | On WorkBuddy Office, keep every lesson or require a gain on validation tasks. Both runs use the same seed, task order and budget. | The rule kept 11 of 20 lessons. Mean test reward rose from 0.675 to 0.684. With one run per condition, the 95% bootstrap interval for the difference (−0.042 to +0.061) leaves the benefit uncertain. |
+
+## Efficiency
+
+**How often must an agent reuse an edit to recover the cost of finding it?** Set a minimum quality level first. If the new harness meets it and saves tokens per task, divide the tokens spent on search and selection by the mean saving per task and round up.
+
+[RSI-Efficiency, Table 4](https://arxiv.org/pdf/2612.22689v1#page=5) compares each revised harness with its own baseline on held-out tasks. Scores and [tokens per task](https://arxiv.org/pdf/2612.22689v1#page=4) are means across two runs. The last two columns show [search costs](https://arxiv.org/pdf/2612.22689v1#page=21) and [projected break-even points](https://arxiv.org/pdf/2612.22689v1#page=8) for each run (S01 / S02).
+
+| Method and task | Mean score, baseline → revised | Mean tokens per task | Search and selection (million tokens) | Extra tasks to break even |
+| --- | --- | --- | --- | --- |
+| **AFlow** on HotpotQA | 53.90% → 54.80% | 30,218 → 6,134 | 20.089 / 22.195 | 841 / 915 |
+| **RRSI** on ALFWorld | 95.44% → 96.35% | 8,298 → 6,416 | 161.754 / 151.358 | 79,542 / 87,461 |
+
+At 10,000 additional tasks, both AFlow runs would recover their search costs and neither RRSI run would. A strict quality requirement can change the decision. AFlow’s [score fell by 0.40 percentage points in S01](https://arxiv.org/pdf/2612.22689v1#page=16) despite the higher two-run mean.
+
+These [projections](https://arxiv.org/pdf/2612.22689v1#page=20) assume stable savings, count both models’ tokens equally and exclude baseline archive construction and final testing. A dollar estimate would also need the price of each model’s inputs and outputs.
+
+## Acceleration
+
+**Does each round add more than the last?** Compare consecutive gains on the same tasks and score scale. If rounds use different budgets, also compare gains per unit of compute or time. A higher final score alone leaves the pace of improvement unknown.
+
+| Study | What carries over? | Comparison | What the result supports |
+| --- | --- | --- | --- |
+| **Zevo** · [Figure 9](https://arxiv.org/html/2612.22933v1#S6.F9) | In the Math L1 run, the agent revises sampling and training settings while keeping the data source and objective fixed. | Compare the first trained checkpoint with the one selected by validation at iteration 7. | Mean held-out accuracy rose from 49.94% to 54.46%. Those two endpoints show a further gain of 4.52 percentage points but cannot tell us whether the gains grew each round. |
+| **RSI meta-analysis** · [Figure 10b and §6.5](https://arxiv.org/html/2612.14864v1#S6.SS5) | Updated weights shape later rounds of training on math and programming tasks. | Of 720 series from 55 studies, 31 series from 10 studies report rounds 1, 2 and 3. Follow those same series throughout. | Mean changes in the log odds of a correct answer relative to round 0 were 0.23, 0.30 and 0.33. The gains over the preceding round were **+0.23, +0.07 and +0.03**. |
+
+The average gain per round shrank on this scale. The estimates still allow either a plateau or slow continued growth. Few studies matched compute across conditions. To ask whether the system got better at making updates, [test the improver](#testing-the-improver) separately.
 
 ## Regressions and safety
 

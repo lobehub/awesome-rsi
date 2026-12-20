@@ -98,7 +98,7 @@ The list also covers bounded forms of self-improvement and techniques that suppo
 
 <!--lint enable no-emphasis-as-heading-->
 
-[Compare the evidence for self-improvement](docs/evidence-comparison.md) to see whether agents make better updates, retain gains when tasks change and catch mistakes before reusing them.
+[Compare the evidence for self-improvement](docs/evidence-comparison.md) to see whether agents make better updates, retain gains and catch mistakes. Check [when an update pays for itself](docs/evidence-comparison.md#efficiency) and [whether gains grow from round to round](docs/evidence-comparison.md#acceleration).
 
 Use the [research artifact index](docs/research-artifacts.md) to find code, data, model weights and evaluation scripts for each comparison.
 
@@ -130,6 +130,7 @@ The papers below cover the foundations and surveys in more depth.
 - [Generalized Agent Iteration: One Formal Framework for Iterative Policy Improvement and Recursive Self-Improvement](https://arxiv.org/abs/2609.13406) - Places iterative policy improvement and recursive self-improvement on one pair of axes, separating them by whether the improving mechanism is part of the agent and whether the evaluation standard is grounded outside it. (arXiv 2026)
 - [Recursive Self-Improvement in AI: A Survey](https://www.preprints.org/manuscript/202609.2680) - Synthesizes 404 references on recursive self-improvement, distinguishing task gains, retained capabilities, and improvements to update mechanisms while examining evidence from independent testing, transfer, and resource-controlled evaluations. (Preprints.org preprint 2026)
 - [Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663) - Surveys recent self-improvement work by update target and loop closure while separating bounded refinement from open-ended RSI. (arXiv 2026)
+- [Recursive Self-Improvement of Large Language Models: A Meta-Analysis](https://arxiv.org/abs/2612.14864) - Reviews 720 outcome series from 55 studies of model weight updates on math and programming tasks, finding diminishing average gains in the 31 series that report the first three rounds. (arXiv 2026)
 - [Safety in Self-Evolving Agents: A Survey](https://arxiv.org/abs/2610.00093) - Reframes safety as whether properties survive the accumulation and cross-context reuse of experience, and maps the field with a transition-centered framework, finding strong evidence for blocking bad state at entry but little for repairing descendants after adaptation resumes. (arXiv 2026)
 - [Self-evolving Embodied AI](https://arxiv.org/abs/2602.04411) - Defines the self-evolving embodied AI paradigm across memory self-updating, task self-switching, environment self-prediction, embodiment self-adaptation, and model self-evolution, and systematically reviews work on each component. (arXiv 2026)
 - [Self-Improvements in Modern Agentic Systems: A Survey](https://arxiv.org/abs/2607.13104) - Unifies self-improving agents through a system-level view of foundation-model and scaffold updates. (arXiv 2026)
