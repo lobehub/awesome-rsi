@@ -98,7 +98,7 @@ The list also covers bounded forms of self-improvement and techniques that suppo
 
 <!--lint enable no-emphasis-as-heading-->
 
-[Compare experiments across 15 studies](docs/evidence-comparison.md) to see which gains survive a fresh attempt, transfer to new tasks, or help an agent make better updates.
+[Compare the evidence for self-improvement](docs/evidence-comparison.md) to see whether agents make better updates, retain gains when tasks change and catch mistakes before reusing them.
 
 Use the [research artifact index](docs/research-artifacts.md) to find code, data, model weights and evaluation scripts for each comparison.
 
