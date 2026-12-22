@@ -74,6 +74,7 @@ Recursive Self-Improvement (RSI) refers to processes in which AI systems improve
   - [Self-Modifying / Self-Evolving Systems](#self-modifying--self-evolving-systems)
   - [Harness / Memory / Skill Evolution](#harness--memory--skill-evolution)
   - [Automated Search / AI R&D](#automated-search--ai-rd)
+  - [Inference & Serving Optimization](#inference--serving-optimization)
 - [Blog Posts & Discussions](#blog-posts--discussions)
 - [Talks & Videos](#talks--videos)
 - [Related Awesome Lists](#related-awesome-lists)
@@ -570,6 +571,10 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [MLEvolve](https://github.com/InternScience/MLEvolve) - Self-evolving multi-agent framework for end-to-end machine-learning algorithm discovery using progressive search and experience-driven memory.
 - [OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve) - Open-source evolutionary coding agent inspired by AlphaEvolve-style program optimization.
 - [POET](https://github.com/uber-research/poet) - Reference implementation for co-evolving environments and their paired agents.
+
+### Inference & Serving Optimization
+
+- [Evalith](https://github.com/EeroEternal/evalith) - Checks candidate serving engines against a baseline and can reject throughput gains when latency regresses on individual workloads, with [selected comparison records](https://github.com/EeroEternal/evalith/tree/main/baselines) available for review.
 
 ## Blog Posts & Discussions
 
