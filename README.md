@@ -376,6 +376,7 @@ Systems that improve the software infrastructure models run on, starting with in
 
 ### Inference & Serving Engine Self-Improvement
 
+- [Evolith](https://github.com/EeroEternal/evolith) - Retests inference settings with a fresh seed and carries approved changes into the next round, with [paired trials](https://github.com/EeroEternal/evolith/blob/main/docs/ppu-zw810e-dsv41-sail-2026-11-28.md) on eight T-Head PPUs but no bundled model weights. (2026)
 - [InferRSI](https://github.com/InferMatrixLab/InferRSI) - Tests inference engine edits for quality and speed against a fixed baseline and compares paired runs with and without shared skills, though some results lack public checkpoint links. (2026)
 - [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](https://arxiv.org/abs/2612.18163) - Uses feedback from past runs to refine how agents [patch SGLang, vLLM and vLLM-Ascend](https://github.com/redai-studio/RedRSI-Serve), reporting up to 4.73× baseline throughput online and 4.46× in batch tests, with no public links to the evaluated checkpoints, full prompt set or cross-run traces. (arXiv 2026)
 - [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](https://arxiv.org/abs/2612.05815) - Lets agents modify a running inference engine and reports 19.0–31.8% higher output throughput than prefix-cached DeepInfer on held-out 256K AgentX traces, with no public links to the evaluated checkpoints. (arXiv 2026)
