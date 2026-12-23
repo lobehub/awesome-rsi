@@ -456,6 +456,7 @@ Safety, stability, goal preservation, corrigibility, and oversight mechanisms fo
 
 ### Supporting Safety Foundations
 
+- [Global Geometry Hides Local Conflict: Coordinate-Level Control of Preference Drift Under Continual Learning](https://arxiv.org/abs/2612.23314) - Filtering LoRA updates by coordinate improves Qwen3-8B’s ranking of held-out response pairs after six training phases, but independent ratings of its generated answers show no consistent gain. (AAAI 2027)
 - [AI Sandbagging: Language Models can Strategically Underperform on Evaluations](https://arxiv.org/abs/2406.07358) - Shows that models can selectively hide capabilities or target lower scores, undermining evaluation-based governance of self-improvement. (ICML 2025)
 - [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](https://arxiv.org/abs/2401.05566) - Demonstrates deceptive policies that remain hidden through standard safety training and can become more robust to detection. (arXiv 2024)
 - [Model Evaluation for Extreme Risks](https://arxiv.org/abs/2305.15324) - Proposes capability and alignment evaluations for dangerous emergent abilities, including autonomous replication and adaptation. (arXiv 2023)
