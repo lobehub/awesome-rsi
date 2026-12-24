@@ -591,6 +591,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 ### Inference & Serving Optimization
 
 - [Evalith](https://github.com/EeroEternal/evalith) - Checks candidate serving engines against a baseline and can reject throughput gains when latency regresses on individual workloads, with [selected comparison records](https://github.com/EeroEternal/evalith/tree/main/baselines) available for review.
+- [EvoInfer](https://github.com/infinigence/EvoInf-EvoInfer) - Profiles a running serving engine, hands kernel and decoder-layer tuning to a coding agent, and admits candidates only through controller-run A/B tests before vendoring them behind default-off switches, shipping [three verified SGLang plugins](https://github.com/infinigence/EvoInf-EvoInfer/tree/main/achievement) while model weights and multi-GPU hosts remain user-supplied.
 
 ## Blog Posts & Discussions
 
