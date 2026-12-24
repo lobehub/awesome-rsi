@@ -398,6 +398,7 @@ Systems that improve the software infrastructure models run on, starting with in
 ### Infrastructure Optimization Benchmarks
 
 - [AutoTuneBench: Trustworthy Measurement for Agent Auto-Tuning of LLM Serving Engines](https://arxiv.org/abs/2609.18123) - Audits agent-proposed optimizations against fixed references and quarantines anomalous speedups, with [public trial records](https://github.com/li-ch/autotunebench/tree/v1.0.0) and API access required to regenerate model proposals. (arXiv 2026)
+- [RSIBench-Infra: Evaluating AI Agents on Real, Production-Scale Infrastructure Optimization](https://rsibench-infra.github.io/) - Scores the [OCI layers](https://github.com/GenSI-THUAIR/RSIBench-Infra) that coding agents submit against fixed SGLang, vLLM and vLLM-Omni baselines, gating each throughput gain on correctness and compliance checks, with five inference tasks runnable from a public Harbor Hub dataset while the remaining fifteen tasks, the full evaluation data bundle and the H200 hosts are not distributed. (2026)
 
 ## Embodied & Physical Self-Improvement
 
