@@ -146,6 +146,7 @@ If a genuinely mixed dated/undated direct-entry list is introduced later, it mus
 | Coding / Software-Engineering Self-Improvement / Iterative Repair & Training | 全带年份 / Year |
 | Automated AI R&D | 全带年份 / Year |
 | Infrastructure-level RSI / Inference & Serving Engine Self-Improvement | 全带年份 / Year |
+| Infrastructure-level RSI / Training Infrastructure Self-Improvement | 全带年份 / Year |
 | Infrastructure-level RSI / GPU Kernel Self-Improvement | 全带年份 / Year |
 | Infrastructure-level RSI / Infrastructure Optimization Benchmarks | 全带年份 / Year |
 | Embodied & Physical Self-Improvement | 全带年份 / Year |
