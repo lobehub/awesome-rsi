@@ -60,6 +60,7 @@ Recursive Self-Improvement (RSI) refers to processes in which AI systems improve
 - [Automated AI R&D](#automated-ai-rd)
 - [Infrastructure-level RSI](#infrastructure-level-rsi)
   - [Inference & Serving Engine Self-Improvement](#inference--serving-engine-self-improvement)
+  - [Training Infrastructure Self-Improvement](#training-infrastructure-self-improvement)
   - [Infrastructure Optimization Benchmarks](#infrastructure-optimization-benchmarks)
 - [Embodied & Physical Self-Improvement](#embodied--physical-self-improvement)
 - [Evolutionary & Open-Ended RSI](#evolutionary--open-ended-rsi)
@@ -373,7 +374,6 @@ Systems that automate parts of AI research and development, including experiment
 - [MLEvolve: A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery](https://arxiv.org/abs/2606.06473) - Combines progressive graph search, retrospective memory, and hierarchical code generation for long-horizon end-to-end machine-learning algorithm discovery. (arXiv 2026)
 - [PEAR: Progressive Evidence-Based AutoResearch for Industrial Search Systems](https://arxiv.org/abs/2609.35031) - Retains context-linked hypotheses and experimental evidence across industrial search strategy updates, using confidence-gated evaluation from proxies to online experiments, with results dependent on private production infrastructure. (arXiv 2026)
 - [Recursive self-improvement of AI research agents](https://arxiv.org/abs/2609.26457) - Makes a research agent's own code the object of optimization, so each accepted rewrite becomes the agent the next round edits, demonstrated in an eight-day autonomous run whose seven successive improvements transfer to four held-out benchmarks. (arXiv 2026)
-- [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](https://arxiv.org/abs/2612.18215) - Revises multi-agent post-training workflows using experience from earlier runs and provides four public recipes with simulated performance checks that cannot measure hardware throughput. (arXiv 2026)
 - [ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents](https://arxiv.org/abs/2609.17523) - Couples an inner loop that evolves the harness with the model fixed to an outer loop that trains the model under the improved harness, so harness evolution shapes training experience and model learning creates new harness opportunities. (arXiv 2026)
 - [Stateless Language Agents: Scaling Long-Horizon Automated Research](https://arxiv.org/abs/2610.07625) - Uses retained code and scores to assign experiments to fresh agent sessions, with most configurations tested once using proprietary models. (arXiv 2026)
 - [Towards End-to-End Automation of AI Research (The AI Scientist-v2)](https://doi.org/10.1038/s41586-026-10265-5) - Uses template-free agentic tree search to propose hypotheses, run experiments, analyze results, and write complete research papers. (Nature 2026)
@@ -382,7 +382,7 @@ Systems that automate parts of AI research and development, including experiment
 
 ## Infrastructure-level RSI
 
-Systems that improve the software infrastructure models run on, starting with inference and serving engines. The update target is engine code and configuration rather than agent harnesses; evidence centers on verified speedups retained in the shipped engine.
+Systems that improve the software infrastructure models run on, spanning inference, serving, and distributed training. The update target is engine code and configuration rather than agent harnesses; evidence centers on verified speedups retained in the shipped engine or the committed training job.
 
 ### Inference & Serving Engine Self-Improvement
 
@@ -394,6 +394,13 @@ Systems that improve the software infrastructure models run on, starting with in
 - [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](https://arxiv.org/abs/2612.05815) - Lets agents modify a running inference engine and reports 19.0–31.8% higher output throughput than prefix-cached DeepInfer on held-out 256K AgentX traces, with no public links to the evaluated checkpoints. (arXiv 2026)
 - [SEIS: Self-Evolving Inference Systems](https://arxiv.org/abs/2610.04646) - Evolves a complete mini-sglang engine through iterative agent sessions that inherit code and reports; the paper reports 3.27× the original throughput for single-request Qwen3-0.6B on an H100 and that by session 20 chained sessions exceed a best-of-k independent-session reference, with no public link to the evolved code or session histories. (arXiv 2026)
 - [SpecPilot: Autonomous Algorithm Discovery and Systems Optimization for Speculative Decoding](https://arxiv.org/abs/2611.02501) - Reuses verified engine patches across rounds and reports 2.13× the stock decoding rate for single-request Qwen3.8-27B with DFlash2 on H100, though the [release](https://github.com/StargazerX0/SpecPilot) omits the held-out requests. (arXiv 2026)
+
+### Training Infrastructure Self-Improvement
+
+Systems that make an existing training job faster by revising launch settings, configuration, and code patches, then carrying verified changes and cross-hardware experience into later jobs.
+
+- [InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure](https://arxiv.org/abs/2611.11558) - Searches launch settings and allowed code patches for an existing training job, re-verifies finalists against the original task contract, and writes each verified result into a [cross-hardware experience bank](https://github.com/TokenRhythm/InfraRSI/tree/main/infrarsi/experience/seed) that seeds later runs, reporting up to 2.75× speedup across four single- and multi-node workloads while the full run logs and the H100 and H200 hosts are not distributed. (arXiv 2026)
+- [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](https://arxiv.org/abs/2612.18215) - Revises multi-agent post-training workflows using experience from earlier runs and provides four public recipes with simulated performance checks that cannot measure hardware throughput. (arXiv 2026)
 
 ### Infrastructure Optimization Benchmarks
 
