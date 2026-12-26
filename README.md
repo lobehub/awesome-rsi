@@ -292,6 +292,7 @@ Primarily bounded self-refinement and verification methods that serve as buildin
 ### Self-Evolving Agent Frameworks
 
 - [AgentFactory: A Self-Evolving Framework Through Executable Subagent Accumulation and Reuse](https://arxiv.org/abs/2603.18000) - Preserves successful solutions as executable subagents and continually refines them from execution feedback for reuse on future tasks. (ACL 2026 System Demonstrations)
+- [AuraWorld: An Agent Harness for Self-Evolving Code to World](https://arxiv.org/abs/2612.26709) - Uses failures in generated worlds to choose new practice tasks and refine scene-specific video renderers, with [examples](https://auraworld-project.github.io/) and four released adapters. (arXiv 2026)
 - [EvoAgent: An Evolvable Agent Framework with Skill Learning and Multi-Agent Delegation](https://arxiv.org/abs/2604.20133) - Accumulates structured skills through a feedback loop and delegates complex tasks through a hierarchy of sub-agents. (arXiv 2026)
 - [Hyperagents](https://arxiv.org/abs/2603.19461) - Combines a task agent with an editable meta-agent whose self-modification procedure can itself evolve and transfer improvements across domains. (arXiv 2026)
 - [Meta^n: Recursive Self-Improvement through Emergent Depth](https://arxiv.org/abs/2608.24735) - Recursively constructs higher-level agent strategies and reusable helpers from previous code and execution traces while keeping the underlying meta-operation fixed. (arXiv 2026)
