@@ -511,6 +511,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450) - Tests five rounds of harness revision by seven fixed-weight models, finding overall gains on 50 held-out tasks for all seven but gains in only 16 of 28 individual model–domain runs. (arXiv 2026)
 - [RSIBench-Data](https://arxiv.org/abs/2607.25886) - Isolates data-centric RSI by asking agents to iteratively improve training-data strategies against checkpoint feedback under a fixed post-training stack. (arXiv 2026)
 - [RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](https://arxiv.org/abs/2612.37516) - Tests frozen robot agents on six changes after practice in simulation and shows that accounting for completion time reverses the top two harnesses on GPT-6.3 Astra. (arXiv 2026)
+- [The Winner's Curse in Recursive Self-Improvement](https://arxiv.org/abs/2612.35155) - Tests a rule that selects edits on each half of a validation batch and checks them on the other half, reporting a mean gain of 4.83 percentage points over a single split across 48 paired runs with eight candidates per step. (arXiv 2026)
 - [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167) - Reports higher validation scores but no consistent advantage for evolved editors on the same target harnesses, a comparison whose paired edit logs could not be verified publicly. (arXiv 2026)
 
 ### Frontier Lab Self-Improvement & AI R&D Evaluation Frameworks
