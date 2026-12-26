@@ -492,6 +492,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 
 ### Direct RSI & Self-Improvement Evaluations
 
+- [Can a Discovery Improve the Next Improver?](https://arxiv.org/abs/2612.40618) - Finds that two teaching rules pass the same 44 of 48 synthetic trials while the full rule beats the restricted rule on final student scores in only 23 trials. (arXiv 2026)
 - [CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](https://arxiv.org/abs/2611.27116) - Gives a research agent 24 hours to revise a target agent’s harness or train its model, then evaluates the selected model and harness together on held-out tasks. (arXiv 2026)
 - [Continual-ARC: Measuring Skill Acquisition over a Working Lifetime](https://arxiv.org/abs/2611.14505) - Separates retention of recurring ARC tasks from generalization to unseen tasks by evaluating learners after a task stream and comparing persistent state with a reset baseline. (arXiv 2026)
 - [Does an AI know when its own code gets worse?](https://ashaarena.com/ai-arena/rewrites/) - Tracks 119 rewrites of game-playing programs by seven models and finds that, when first asked with the old and new versions labeled, five models predicted higher ratings for all 90 rewrites they assessed, though ratings rose in only 60 cases and clearly fell in nine. (community benchmark 2026)
