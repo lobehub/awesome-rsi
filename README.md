@@ -390,7 +390,6 @@ Systems that automate parts of AI research and development, including experiment
 - [MLEvolve: A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery](https://arxiv.org/abs/2606.06473) - Combines progressive graph search, retrospective memory, and hierarchical code generation for long-horizon end-to-end machine-learning algorithm discovery. (arXiv 2026)
 - [PEAR: Progressive Evidence-Based AutoResearch for Industrial Search Systems](https://arxiv.org/abs/2609.35031) - Retains context-linked hypotheses and experimental evidence across industrial search strategy updates, using confidence-gated evaluation from proxies to online experiments, with results dependent on private production infrastructure. (arXiv 2026)
 - [Recursive self-improvement of AI research agents](https://arxiv.org/abs/2609.26457) - Makes a research agent's own code the object of optimization, so each accepted rewrite becomes the agent the next round edits, demonstrated in an eight-day autonomous run whose seven successive improvements transfer to four held-out benchmarks. (arXiv 2026)
-- [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](https://arxiv.org/abs/2612.18215) - Revises multi-agent post-training workflows using experience from earlier runs and provides four public recipes with simulated performance checks that cannot measure hardware throughput. (arXiv 2026)
 - [ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents](https://arxiv.org/abs/2609.17523) - Couples an inner loop that evolves the harness with the model fixed to an outer loop that trains the model under the improved harness, so harness evolution shapes training experience and model learning creates new harness opportunities. (arXiv 2026)
 - [Stateless Language Agents: Scaling Long-Horizon Automated Research](https://arxiv.org/abs/2610.07625) - Uses retained code and scores to assign experiments to fresh agent sessions, with most configurations tested once using proprietary models. (arXiv 2026)
 - [Towards End-to-End Automation of AI Research (The AI Scientist-v2)](https://doi.org/10.1038/s41586-026-10265-5) - Uses template-free agentic tree search to propose hypotheses, run experiments, analyze results, and write complete research papers. (Nature 2026)
@@ -399,7 +398,7 @@ Systems that automate parts of AI research and development, including experiment
 
 ## Infrastructure-level RSI
 
-Systems that improve the software infrastructure models run on, starting with inference and serving engines. The update target is engine code and configuration rather than agent harnesses; evidence centers on verified speedups retained in the shipped engine.
+These systems revise the code and settings used for training, inference, serving, and GPU kernels. Evidence includes measured speedups and checks that the changes preserve the original task.
 
 ### Inference & Serving Engine Self-Improvement
 
@@ -414,8 +413,12 @@ Systems that improve the software infrastructure models run on, starting with in
 
 ### Training Infrastructure Self-Improvement
 
+These systems retain measurements, checks, or workflow changes that guide later training runs.
+
 - [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://arxiv.org/abs/2612.11567) - Shows how a numerically incorrect training change can survive a loss-based replay check and how independent operator tests can reject it before subsequent rounds inherit it. (arXiv 2026)
 - [HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training](https://arxiv.org/abs/2612.05885) - Turns distributed training failures into reusable checks and compares two frozen versions on eight decisions, including cases newly covered by the later checks. (arXiv 2026)
+- [InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure](https://arxiv.org/abs/2611.11558) - Reuses [measurements from other GPUs](https://github.com/TokenRhythm/InfraRSI/tree/main/infrarsi/experience/seed) to optimize training, reporting a 1.82× speedup over baseline versus 1.70× from a cold start for Qwen3.5-9B on eight H100s, with full trial logs unavailable. (arXiv 2026)
+- [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](https://arxiv.org/abs/2612.18215) - Revises multi-agent post-training workflows using experience from earlier runs and provides four public recipes with simulated performance checks that cannot measure hardware throughput. (arXiv 2026)
 
 ### GPU Kernel Self-Improvement
 
