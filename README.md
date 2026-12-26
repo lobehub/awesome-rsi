@@ -508,6 +508,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838) - Asks agents to improve a working method on visible examples and scores it once on hidden inputs across 35 public and 45 private research tasks. (arXiv 2026)
 - [RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science](https://arxiv.org/abs/2612.10785) - Compares a fixed research supervisor with one that can revise itself across 48 projects and tests cross-project transfer in a benchmark requiring eight GPUs. (arXiv 2026)
 - [RSIBench-Data](https://arxiv.org/abs/2607.25886) - Isolates data-centric RSI by asking agents to iteratively improve training-data strategies against checkpoint feedback under a fixed post-training stack. (arXiv 2026)
+- [The Winner's Curse in Recursive Self-Improvement](https://arxiv.org/abs/2612.35155) - Tests a rule that selects edits on each half of a validation batch and checks them on the other half, reporting a mean gain of 4.83 percentage points over a single split across 48 paired runs with eight candidates per step. (arXiv 2026)
 - [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167) - Reports higher validation scores but no consistent advantage for evolved editors on the same target harnesses, a comparison whose paired edit logs could not be verified publicly. (arXiv 2026)
 
 ### Frontier Lab Self-Improvement & AI R&D Evaluation Frameworks
