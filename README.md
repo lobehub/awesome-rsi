@@ -577,6 +577,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 ### Agent Capability Proxies
 
 - [ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence](https://arxiv.org/abs/2603.24621) - Requires agents to explore unfamiliar interactive environments, infer goals, model environment dynamics, remember, and plan, measuring adaptive interaction and generalization bottlenecks for self-improvement. (arXiv 2026)
+- [battle.training Bench v1.1](https://github.com/novalis78/battle-training-bench/tree/v1.1) - Compares coding agents’ first and final controller submissions against fixed opponents on private maps across [15 valid pilot runs](https://battle.training/bench/v1.1/controlled-edition.json) with unequal development times. (Technical report 2026)
 - [Long-Horizon-Terminal-Bench](https://arxiv.org/abs/2607.08964) - Evaluates agents on 46 terminal tasks requiring sustained execution across hundreds of episodes with dense intermediate rewards. (arXiv 2026)
 - [OSWorld 2.0](https://arxiv.org/abs/2606.29537) - Measures computer-use agents on 108 realistic end-to-end workflows whose median human completion time is about 1.6 hours. (arXiv 2026)
 - [RoboQuest: Generalist Physical Agents that Search, Inspect and Test](https://arxiv.org/abs/2610.10388) - Tests multimodal agents controlling a simulated mobile robot on 10 kitchen tasks whose key information is absent and must be gathered before committing. (arXiv 2026)
