@@ -591,6 +591,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [HyperAgents](https://github.com/facebookresearch/HyperAgents) - Self-referential agent framework in which an editable meta-agent improves itself and the task agent for computable objectives.
 - [NS-RSI](https://github.com/l4rp7/ns-rsi) - Checks candidate LoRA updates for retention before activating the accepted adapter for later requests.
 - [OpenAmer](https://github.com/openamer/openamer) - Provides a personal agent runtime that checks edits to its own code and skill files, retains accepted changes on disk, and restores the previous contents when verification fails.
+- [Recursive Self-improvement](https://github.com/foundersandcoders/recursive-self-improvement) - Lets a parent agent rewrite its own sequence of instructions after a failed quiz item and archives the evaluated descendants in a teaching notebook that requires a paid model API.
 - [recursive-self-improvement-demo](https://github.com/aznaik/recursive-self-improvement-demo) - Demonstrates a deterministic offline agent that changes three predefined ticket-routing rules and saves a revision only after development and regression checks.
 - [SEAL](https://github.com/Continual-Intelligence/SEAL) - Official code for language models that generate their own adaptation data and update instructions.
 - [SIA](https://github.com/hexo-ai/sia) - Self-improving AI framework that iteratively updates an agent harness and, when configured, the target model's weights.
