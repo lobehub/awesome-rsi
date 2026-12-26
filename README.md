@@ -508,7 +508,9 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents](https://arxiv.org/abs/2611.01736) - Evaluates whether updated agents can continue improving their own harness and weights, reporting successive gains in one knowledge-directed run whose successor checkpoints and exact evaluation sample could not be verified publicly. (arXiv 2026)
 - [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838) - Asks agents to improve a working method on visible examples and scores it once on hidden inputs across 35 public and 45 private research tasks. (arXiv 2026)
 - [RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science](https://arxiv.org/abs/2612.10785) - Compares a fixed research supervisor with one that can revise itself across 48 projects and tests cross-project transfer in a benchmark requiring eight GPUs. (arXiv 2026)
+- [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450) - Tests five rounds of harness revision by seven fixed-weight models, finding overall gains on 50 held-out tasks for all seven but gains in only 16 of 28 individual model–domain runs. (arXiv 2026)
 - [RSIBench-Data](https://arxiv.org/abs/2607.25886) - Isolates data-centric RSI by asking agents to iteratively improve training-data strategies against checkpoint feedback under a fixed post-training stack. (arXiv 2026)
+- [RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](https://arxiv.org/abs/2612.37516) - Tests frozen robot agents on six changes after practice in simulation and shows that accounting for completion time reverses the top two harnesses on GPT-6.3 Astra. (arXiv 2026)
 - [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167) - Reports higher validation scores but no consistent advantage for evolved editors on the same target harnesses, a comparison whose paired edit logs could not be verified publicly. (arXiv 2026)
 
 ### Frontier Lab Self-Improvement & AI R&D Evaluation Frameworks
@@ -572,6 +574,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [Continual Harness](https://github.com/sethkarten/continual-harness) - Self-improving agent harness that adapts online from experience while maintaining a continuous environment trajectory.
 - [EvoAgentX](https://github.com/EvoAgentX/EvoAgentX) - Self-evolving agent framework for automatically building, evaluating, and optimizing agentic workflows.
 - [EvolveR](https://github.com/KnowledgeXLab/EvolveR) - Self-evolving LLM-agent framework that improves through a closed-loop, experience-driven lifecycle.
+- [FlashRSI](https://github.com/RUC-NLPIR/FlashRSI) - Shows how harness optimizers select candidates through recorded search histories and file changes in an [experiment explorer](https://ruc-nlpir.github.io/FlashRSI/experiments/) that omits test scores.
 - [Gear](https://github.com/rsi-gear/gear) - Uses execution traces and benchmark feedback to iteratively optimize agent prompts, tools, and workflows, retaining versioned harness candidates for later rounds.
 - [harness-zero](https://github.com/metaevo-ai/harness-zero) - Official implementation of Harness-Zero: Harness Distillation via Agent-as-Harness.
 - [Letta Code](https://github.com/letta-ai/letta-code) - Memory-first coding-agent harness whose long-lived agents rewrite context and learn skills from experience.
