@@ -404,6 +404,7 @@ Systems that improve the software infrastructure models run on, starting with in
 
 ### Training Infrastructure Self-Improvement
 
+- [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://arxiv.org/abs/2612.11567) - Shows how a numerically incorrect training change can survive a loss-based replay check and how independent operator tests can reject it before subsequent rounds inherit it. (arXiv 2026)
 - [HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training](https://arxiv.org/abs/2612.05885) - Turns distributed training failures into reusable checks and compares two frozen versions on eight decisions, including cases newly covered by the later checks. (arXiv 2026)
 
 ### GPU Kernel Self-Improvement
