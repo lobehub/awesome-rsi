@@ -60,6 +60,7 @@ Recursive Self-Improvement (RSI) refers to processes in which AI systems improve
 - [Automated AI R&D](#automated-ai-rd)
 - [Infrastructure-level RSI](#infrastructure-level-rsi)
   - [Inference & Serving Engine Self-Improvement](#inference--serving-engine-self-improvement)
+  - [Training Infrastructure Self-Improvement](#training-infrastructure-self-improvement)
   - [GPU Kernel Self-Improvement](#gpu-kernel-self-improvement)
   - [Infrastructure Optimization Benchmarks](#infrastructure-optimization-benchmarks)
 - [Embodied & Physical Self-Improvement](#embodied--physical-self-improvement)
@@ -400,6 +401,10 @@ Systems that improve the software infrastructure models run on, starting with in
 - [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](https://arxiv.org/abs/2612.05815) - Lets agents modify a running inference engine and reports 19.0–31.8% higher output throughput than prefix-cached DeepInfer on held-out 256K AgentX traces, with no public links to the evaluated checkpoints. (arXiv 2026)
 - [SEIS: Self-Evolving Inference Systems](https://arxiv.org/abs/2610.04646) - Evolves a complete mini-sglang engine through iterative agent sessions that inherit code and reports; the paper reports 3.27× the original throughput for single-request Qwen3-0.6B on an H100 and that by session 20 chained sessions exceed a best-of-k independent-session reference, with no public link to the evolved code or session histories. (arXiv 2026)
 - [SpecPilot: Autonomous Algorithm Discovery and Systems Optimization for Speculative Decoding](https://arxiv.org/abs/2611.02501) - Reuses verified engine patches across rounds and reports 2.13× the stock decoding rate for single-request Qwen3.8-27B with DFlash2 on H100, though the [release](https://github.com/StargazerX0/SpecPilot) omits the held-out requests. (arXiv 2026)
+
+### Training Infrastructure Self-Improvement
+
+- [HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training](https://arxiv.org/abs/2612.05885) - Turns distributed training failures into reusable checks and compares two frozen versions on eight decisions, including cases newly covered by the later checks. (arXiv 2026)
 
 ### GPU Kernel Self-Improvement
 
