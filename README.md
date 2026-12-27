@@ -524,6 +524,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 
 ### Direct RSI & Self-Improvement Evaluations
 
+- [Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](https://arxiv.org/abs/2610.27610) - Codes 114 studies and finds that among 90 self-identified RSI studies, only 22% audit two or more full-loop reruns and only 4 of 26 claiming improved procedures use matched starting artifacts and budgets. (arXiv 2026)
 - [Can a Discovery Improve the Next Improver?](https://arxiv.org/abs/2612.40618) - Finds that two teaching rules pass the same 44 of 48 synthetic trials while the full rule beats the restricted rule on final student scores in only 23 trials. (arXiv 2026)
 - [CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](https://arxiv.org/abs/2611.27116) - Gives a research agent 24 hours to revise a target agent’s harness or train its model, then evaluates the selected model and harness together on held-out tasks. (arXiv 2026)
 - [Continual-ARC: Measuring Skill Acquisition over a Working Lifetime](https://arxiv.org/abs/2611.14505) - Separates retention of recurring ARC tasks from generalization to unseen tasks by evaluating learners after a task stream and comparing persistent state with a reset baseline. (arXiv 2026)
