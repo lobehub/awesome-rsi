@@ -422,6 +422,7 @@ These systems retain measurements, checks, or workflow changes that guide later 
 
 ### GPU Kernel Self-Improvement
 
+- [ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents](https://arxiv.org/abs/2611.04998) - Profiles a reference kernel, distills validated architectural decisions into a hardware-mechanism [knowledge base](https://github.com/OpenBMB/ForgeKernel) that outlives the run, and promotes each accepted kernel to the reference for the next round, matching or beating 18 of 22 expert-library kernels across 27 operators on Hopper and Blackwell by up to 170.6% with the Apache-2.0 release shipping the generated kernels. (arXiv 2026)
 - [Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](https://arxiv.org/abs/2612.33075) - Compares inherited and rebuilt kernel optimizers under matched feedback, reporting lower total token use for the inherited optimizer on one held-out convolution kernel. (arXiv 2026)
 
 ### Infrastructure Optimization Benchmarks
