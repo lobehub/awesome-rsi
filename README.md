@@ -294,6 +294,7 @@ General extensibility alone is insufficient. An RSI substrate should expose agen
 
 Primarily bounded self-refinement and verification methods that serve as building blocks for persistent self-improving systems.
 
+- [Specular: Push-Button Model Checking of Real-World Systems](https://arxiv.org/abs/2607.25333) - Revises TLA+ models and inferred properties against code-level validation and carries a prior run's model suite and trace harness into the next source revision, with [code, skills and an ablation report](https://github.com/specula-org/Specula) public but no released artifact set behind its aggregate bug-finding claims. (arXiv 2026)
 - [Chain-of-Verification Reduces Hallucination in Large Language Models](https://arxiv.org/abs/2309.11495) - Plans and answers independent verification questions before producing a revised response. (Findings of ACL 2024)
 - [CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing](https://arxiv.org/abs/2305.11738) - Uses external tools to validate an output and converts the resulting evidence into iterative corrections. (ICLR 2024)
 - [Large Language Models Cannot Self-Correct Reasoning Yet](https://arxiv.org/abs/2310.01798) - Shows that intrinsic self-correction can degrade reasoning without reliable external feedback and defines an important negative baseline. (ICLR 2024)
