@@ -26,11 +26,11 @@ Recursive Self-Improvement (RSI) refers to processes in which AI systems improve
 </p>
 
 <!-- whats-new:start -->
-| Added      | What's New                                                                                                   | Review                                                  |
-| ---------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
-| 2026-12-17 | **HarnessDistill** trains a LoRA adapter on tested bug fixes and evaluates it on 20 held-out tasks.          | [#147](https://github.com/lobehub/awesome-rsi/pull/147) |
-| 2026-12-15 | **EvoPrivacy** shows how an agent’s saved notes can lead it to share restricted data in a different context. | [#144](https://github.com/lobehub/awesome-rsi/pull/144) |
-| 2026-12-15 | **Habitat** lets agents choose which experiences to train into a LoRA adapter for their next session.        | [#145](https://github.com/lobehub/awesome-rsi/pull/145) |
+| Added      | What's New                                                                                                      | Review                                                  |
+| ---------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| 2026-12-27 | In **battle.training Bench v1.1**, the final controller outscored the initial one in 13 of 15 valid pilot runs. | [#243](https://github.com/lobehub/awesome-rsi/pull/243) |
+| 2026-12-27 | **ForgeKernel** sped up an H100 attention kernel by 9.9% in one round and a further 4.2% in the next.           | [#244](https://github.com/lobehub/awesome-rsi/pull/244) |
+| 2026-12-27 | In **Learning to Share, Not to Reason**, agents shared every private fact in about 86% of runs, up from 0%.     | [#247](https://github.com/lobehub/awesome-rsi/pull/247) |
 <!-- whats-new:end -->
 
 [All releases](https://github.com/lobehub/awesome-rsi/releases)
@@ -420,7 +420,7 @@ These systems retain measurements, checks, or workflow changes that guide later 
 - [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://arxiv.org/abs/2612.11567) - Shows how a numerically incorrect training change can survive a loss-based replay check and how independent operator tests can reject it before subsequent rounds inherit it. (arXiv 2026)
 - [HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training](https://arxiv.org/abs/2612.05885) - Turns distributed training failures into reusable checks and compares two frozen versions on eight decisions, including cases newly covered by the later checks. (arXiv 2026)
 - [InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure](https://arxiv.org/abs/2611.11558) - Reuses [measurements from other GPUs](https://github.com/TokenRhythm/InfraRSI/tree/main/infrarsi/experience/seed) to optimize training, reporting a 1.82× speedup over baseline versus 1.70× from a cold start for Qwen3.5-9B on eight H100s, with full trial logs unavailable. (arXiv 2026)
-- [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](https://arxiv.org/abs/2612.18215) - Revises multi-agent post-training workflows using experience from earlier runs and provides four public recipes with simulated performance checks that cannot measure hardware throughput. (arXiv 2026)
+- [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](https://arxiv.org/abs/2612.18215) - Revises multi-agent post-training workflows using experience from earlier runs and provides [four public recipes](https://github.com/redai-studio/RedRSI-RL/tree/main/recipes) with simulated performance checks that cannot measure hardware throughput. (arXiv 2026)
 
 ### GPU Kernel Self-Improvement
 
