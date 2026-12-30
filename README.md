@@ -26,11 +26,11 @@ Recursive Self-Improvement (RSI) refers to processes in which AI systems improve
 </p>
 
 <!-- whats-new:start -->
-| Added      | What's New                                                                                                   | Review                                                  |
-| ---------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
-| 2026-12-17 | **HarnessDistill** trains a LoRA adapter on tested bug fixes and evaluates it on 20 held-out tasks.          | [#147](https://github.com/lobehub/awesome-rsi/pull/147) |
-| 2026-12-15 | **EvoPrivacy** shows how an agent’s saved notes can lead it to share restricted data in a different context. | [#144](https://github.com/lobehub/awesome-rsi/pull/144) |
-| 2026-12-15 | **Habitat** lets agents choose which experiences to train into a LoRA adapter for their next session.        | [#145](https://github.com/lobehub/awesome-rsi/pull/145) |
+| Added      | What's New                                                                                                      | Review                                                  |
+| ---------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| 2026-12-27 | In **battle.training Bench v1.1**, the final controller outscored the initial one in 13 of 15 valid pilot runs. | [#243](https://github.com/lobehub/awesome-rsi/pull/243) |
+| 2026-12-27 | **ForgeKernel** sped up an H100 attention kernel by 9.9% in one round and a further 4.2% in the next.           | [#244](https://github.com/lobehub/awesome-rsi/pull/244) |
+| 2026-12-27 | In **Learning to Share, Not to Reason**, agents shared every private fact in about 86% of runs, up from 0%.     | [#247](https://github.com/lobehub/awesome-rsi/pull/247) |
 <!-- whats-new:end -->
 
 [All releases](https://github.com/lobehub/awesome-rsi/releases)
