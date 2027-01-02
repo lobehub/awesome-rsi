@@ -629,6 +629,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [Raven](https://github.com/EverMind-AI/Raven) - Multi-agent harness built for recursive self-improvement that splits its agent loop into Memory, Planning, Capability, and Action strategy modules, which an experimental Curator rewrites per agent and installs only after verification.
 - [Reef](https://github.com/Human-Agent-Society/reef) - Continual-learning serving infrastructure that records agent interactions, turns matched feedback into model-weight or harness updates, and publishes accepted updates as versioned artifacts.
 - [ReMe](https://github.com/agentscope-ai/ReMe) - Local-first agent memory system that consolidates conversations and resources into persistent, evolving Markdown knowledge for reuse across agents.
+- [rsi-anything](https://github.com/rogerscristo/rsi-anything) - Dual-loop recursive self-improvement engine (CLI, 9-tool MCP server, and Agent Skill) that pairs deterministic keep/revert tuning and hard guardrail vetoes with a 5-stage defect memory ratchet, Pareto lineage, and independent review ledgers across 18 benchmarks.
 - [Voyager](https://github.com/MineDojo/Voyager) - Embodied lifelong-learning agent with automatic curriculum, iterative prompting, and a reusable skill library.
 
 ### Automated Search / AI R&D
